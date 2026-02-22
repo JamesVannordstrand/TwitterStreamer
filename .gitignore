@@ -1,0 +1,14 @@
+# Build Artifacts 
+target/ 
+
+# Metadata Artifacts
+project/target/
+project/project/target/
+
+# Scala Related Extension Data
+.metals/
+.bloop/
+.bsp/
+
+# VS Code
+.vscode/
